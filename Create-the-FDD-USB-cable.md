@@ -11,4 +11,4 @@ KH-930とパソコンを接続するUSBケーブル(FDD-USB cable)の作り方�
 ## 手順
 てじゅん
 てじゅん
-てじゅん
+てじゅん![](https://github.com/matsujirushi/amiko/blob/master/wiki/img/20150108A.jpg)
